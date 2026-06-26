@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empress Farms – Freshly Roasted, Royally Delicious</title>
+  <meta name="description" content="Empress Farms – 100% pure Arabica & Robusta coffee from Chikmagalur, freshly roasted weekly in small batches since 1991. No chicory. No additives. Just exceptional coffee.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+  ============================= -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-main">Empress Farms</span>
+        <span class="nav-logo-est">Est. 1991</span>
+      </a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#journey">Our Story</a></li>
+        <li><a href="#brew">Brew Guide</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#buy" class="nav-cta">Buy Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================
+       HERO
+  ============================= -->
+  <section class="hero" id="home">
+    <div class="hero-image-wrap">
+      <img src="images/hero.png" alt="Empress Farms – hands picking fresh coffee cherries on a lush plantation" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text-block">
+        <p class="hero-eyebrow reveal">Single Origin &nbsp;·&nbsp; Small Batch &nbsp;·&nbsp; Since 1991</p>
+        <h1 class="hero-headline reveal reveal-delay-1">India's Heritage<br><em>in Every Cup</em></h1>
+        <p class="hero-sub reveal reveal-delay-2">100% pure Arabica &amp; Robusta from Chikmagalur's finest estates — freshly roasted weekly, sealed to perfection. No chicory. No additives. Just extraordinary coffee.</p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#products" class="btn btn-primary">Explore Our Coffee</a>
+          <a href="#buy" class="btn btn-ghost">Shop Now</a>
+        </div>
+      </div>
+    </div>
+    <a href="#products" class="hero-scroll" aria-label="Scroll to products">
+      <span class="scroll-mouse"><span class="scroll-dot"></span></span>
+    </a>
+  </section>
+
+  <!-- ============================
+       TRUST BAR
+  ============================= -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>FSSAI Certified</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Roasted Fresh Weekly</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span>Ethically Sourced</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span>Zero Additives</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <span>GST Registered</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================
+       PRODUCTS
+  ============================= -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">Our Collection</p>
+        <h2 class="section-title reveal reveal-delay-1">Choose Your Type</h2>
+      </div>
+
+      <div class="product-tabs reveal reveal-delay-2">
+        <button class="tab-btn active" data-tab="arabica">Arabica</button>
+        <button class="tab-btn" data-tab="robusta">Robusta</button>
+        <button class="tab-btn" data-tab="green">Green Beans</button>
+      </div>
+
+      <!-- ARABICA TAB -->
+      <div class="tab-content active" id="tab-arabica">
+        <div class="product-grid">
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img src="images/arabica-beans-1.png" alt="Empress Farms Arabica Whole Beans 200g on orange background">
+              <span class="product-badge">Bestseller</span>
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Whole Beans</p>
+              <h3 class="product-name">Chikmagalur Arabica</h3>
+              <p class="product-weight">200g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; AAA Grade</p>
+              <p class="product-desc">Velvety mouthfeel with rich chocolate undertones and bright citrus notes. Excellent for espresso machines and French press.</p>
+              <div class="product-tags">
+                <span>Chocolate</span><span>Citrus</span><span>Low Acid</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal reveal-delay-1">
+            <div class="product-img-wrap">
+              <img src="images/arabica-beans-2.jpg" alt="Empress Farms Arabica Whole Beans 175g on green beans background">
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Whole Beans</p>
+              <h3 class="product-name">Chikmagalur Arabica</h3>
+              <p class="product-weight">175g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; AAA Grade</p>
+              <p class="product-desc">Single-origin Arabica delivering a smooth yet strong profile. Naturally balanced bitterness with an enduring rich aroma.</p>
+              <div class="product-tags">
+                <span>Smooth</span><span>Balanced</span><span>Aromatic</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal reveal-delay-2">
+            <div class="product-img-wrap">
+              <img src="images/arabica-powder-cup.png" alt="Empress Farms Arabica Coffee Powder 225g with brewed cup">
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Ground Coffee</p>
+              <h3 class="product-name">Arabica Filter Powder</h3>
+              <p class="product-weight">225g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; 100% Coffee</p>
+              <p class="product-desc">Freshly ground Arabica perfect for South Indian filter, French press, and pour-over. Zero chicory — pure, honest coffee.</p>
+              <div class="product-tags">
+                <span>Filter</span><span>No Chicory</span><span>French Press</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal reveal-delay-3">
+            <div class="product-img-wrap">
+              <img src="images/52 copy.jpg" alt="Empress Farms Arabica Dark Roast Powder 175g on burlap with coffee cherries">
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Ground Coffee</p>
+              <h3 class="product-name">Arabica Dark Roast Powder</h3>
+              <p class="product-weight">175g &nbsp;·&nbsp; Medium-Dark Roast &nbsp;·&nbsp; 100% Coffee</p>
+              <p class="product-desc">Deeper, bolder Arabica with intensified chocolate notes and a lingering finish. Ideal for moka pot and strong espresso lovers.</p>
+              <div class="product-tags">
+                <span>Bold</span><span>Moka Pot</span><span>Espresso</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROBUSTA TAB -->
+      <div class="tab-content" id="tab-robusta">
+        <div class="product-grid">
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img src="images/robusta-roaster.png" alt="Empress Farms Robusta Whole Beans 200g held in front of roasting machine">
+              <span class="product-badge">Fresh Roast</span>
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Whole Beans</p>
+              <h3 class="product-name">Robusta Coffee Beans</h3>
+              <p class="product-weight">200g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; AAA Grade</p>
+              <p class="product-desc">Strong, full-bodied with a natural earthy character. Higher caffeine than Arabica — for those who mean serious business in the morning.</p>
+              <div class="product-tags">
+                <span>Strong</span><span>Earthy</span><span>High Caffeine</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal reveal-delay-1">
+            <div class="product-img-wrap">
+              <img src="images/robusta-hand.png" alt="Empress Farms Robusta Whole Beans 125g on green background">
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Whole Beans</p>
+              <h3 class="product-name">Robusta Coffee Beans</h3>
+              <p class="product-weight">125g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; AAA Grade</p>
+              <p class="product-desc">Our starter pack of bold Robusta. Perfect for blending with Arabica to build your own signature espresso or enjoying solo.</p>
+              <div class="product-tags">
+                <span>Bold</span><span>Starter Pack</span><span>Blend Ready</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal reveal-delay-2">
+            <div class="product-img-wrap">
+              <img src="images/robusta-powder.png" alt="Empress Farms Robusta Coffee Powder 225g on wooden table">
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Ground Coffee</p>
+              <h3 class="product-name">Robusta Filter Powder</h3>
+              <p class="product-weight">225g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; 100% Coffee</p>
+              <p class="product-desc">Freshly ground Robusta delivering a bold, intense brew session after session. No fillers, no chicory. Pure coffee power.</p>
+              <div class="product-tags">
+                <span>Intense</span><span>Filter</span><span>No Chicory</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal reveal-delay-3">
+            <div class="product-img-wrap">
+              <img src="images/robusta-jar.png" alt="Empress Farms Robusta Coffee Powder 175g pouch with glass jar">
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Ground Coffee</p>
+              <h3 class="product-name">Robusta Premium Powder</h3>
+              <p class="product-weight">175g &nbsp;·&nbsp; Medium Roast &nbsp;·&nbsp; 100% Coffee</p>
+              <p class="product-desc">Rich, full-bodied Robusta ground coffee. Available with a resealable pouch to keep your coffee at peak freshness.</p>
+              <div class="product-tags">
+                <span>Rich</span><span>Full-Bodied</span><span>Premium</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GREEN BEANS TAB -->
+      <div class="tab-content" id="tab-green">
+        <div class="product-grid product-grid--single">
+          <div class="product-card product-card--featured reveal">
+            <div class="product-img-wrap">
+              <img src="images/green-beans.png" alt="Empress Farms Green Coffee Beans 200g unroasted Arabica AAA">
+              <span class="product-badge product-badge--green">Health Focused</span>
+            </div>
+            <div class="product-info">
+              <p class="product-variant">Unroasted &nbsp;·&nbsp; Raw</p>
+              <h3 class="product-name">Green Coffee Beans</h3>
+              <p class="product-weight">200g &nbsp;·&nbsp; Arabica AAA &nbsp;·&nbsp; Unroasted</p>
+              <p class="product-desc">Raw, unroasted Arabica AAA beans naturally rich in chlorogenic acid and antioxidants. Widely sought for weight management support. Steep in warm water or cold-brew for a light, earthy infusion. No roasting means all the natural plant compounds are fully preserved.</p>
+              <div class="product-tags">
+                <span>Unroasted</span><span>Antioxidant Rich</span><span>Weight Management</span><span>AAA Grade</span><span>Natural</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       COFFEE JOURNEY
+  ============================= -->
+  <section class="journey" id="journey">
+    <div class="journey-image-wrap">
+      <img src="images/journey.png" alt="Empress Farms Coffee Journey – from green unroasted beans to perfectly roasted coffee" class="journey-img">
+    </div>
+    <div class="journey-overlay"></div>
+    <div class="journey-content container">
+      <p class="section-eyebrow light reveal">Our Story</p>
+      <h2 class="section-title light reveal reveal-delay-1">Over Three Decades of<br><em>Roasting Excellence</em></h2>
+      <p class="journey-text reveal reveal-delay-2">Founded in 1991, Empress Farms began with a single vision — to bring India's finest coffee estates directly to your cup. Our master roasters have crafted a meticulous 5-step evaluation process, ensuring every single batch meets our uncompromising standard of excellence. From cherry to cup, we control every stage.</p>
+      <div class="journey-stats reveal reveal-delay-3">
+        <div class="stat">
+          <span class="stat-num">35+</span>
+          <span class="stat-label">Years of Heritage</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">AAA</span>
+          <span class="stat-label">Grade Only</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Step Quality Check</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Additives. Ever.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       BREW GUIDE
+  ============================= -->
+  <section class="brew" id="brew">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">Brew Guide</p>
+        <h2 class="section-title reveal reveal-delay-1">Your Perfect Cup,<br>Every Time</h2>
+        <p class="section-sub reveal reveal-delay-2">Every brewing method unlocks a different character in our coffee. Here's how to get the best from your Empress Farms beans.</p>
+      </div>
+      <div class="brew-grid">
+        <div class="brew-card reveal">
+          <div class="brew-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3 class="brew-method">Espresso</h3>
+          <ul class="brew-steps">
+            <li><span>Grind</span>Fine</li>
+            <li><span>Dose</span>18g</li>
+            <li><span>Time</span>25–30 seconds</li>
+            <li><span>Result</span>Rich crema, chocolate-citrus finish</li>
+          </ul>
+        </div>
+        <div class="brew-card reveal reveal-delay-1">
+          <div class="brew-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <h3 class="brew-method">French Press</h3>
+          <ul class="brew-steps">
+            <li><span>Grind</span>Coarse</li>
+            <li><span>Ratio</span>1:15 coffee to water</li>
+            <li><span>Steep</span>4 minutes</li>
+            <li><span>Result</span>Full-bodied, velvety cup</li>
+          </ul>
+        </div>
+        <div class="brew-card reveal reveal-delay-2">
+          <div class="brew-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+          </div>
+          <h3 class="brew-method">South Indian Filter</h3>
+          <ul class="brew-steps">
+            <li><span>Grind</span>Medium-Coarse</li>
+            <li><span>Dose</span>3 tbsp per filter</li>
+            <li><span>Method</span>Slow drip decoction</li>
+            <li><span>Result</span>Balanced, aromatic traditional brew</li>
+          </ul>
+        </div>
+        <div class="brew-card reveal reveal-delay-3">
+          <div class="brew-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="brew-method">Pour-Over / Drip</h3>
+          <ul class="brew-steps">
+            <li><span>Grind</span>Medium</li>
+            <li><span>Ratio</span>1:16 coffee to water</li>
+            <li><span>Time</span>2.5–3 minutes</li>
+            <li><span>Result</span>Clean, nuanced flavour clarity</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       WHY EMPRESS FARMS
+  ============================= -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">Our Promise</p>
+        <h2 class="section-title light reveal reveal-delay-1">Why Empress Farms</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3>Single Origin</h3>
+          <p>100% pure Chikmagalur Arabica and Robusta. You know exactly where your coffee comes from — no mystery blends.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-1">
+          <div class="why-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Roasted Fresh Weekly</h3>
+          <p>We roast in small batches every week and seal immediately to lock in peak aroma. Your coffee is never sitting in a warehouse.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-2">
+          <div class="why-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Zero Additives</h3>
+          <p>No chicory, no preservatives, no added sugar, no artificial flavors. Just pure coffee as nature intended it to be.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-3">
+          <div class="why-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h3>35+ Years of Expertise</h3>
+          <p>Our master roasters bring decades of experience and a meticulous 5-step evaluation process to every single batch.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-4">
+          <div class="why-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Ethically Sourced</h3>
+          <p>We work directly with farmers in Chikmagalur ensuring fair practices and sustainable cultivation from harvest to cup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       WHERE TO BUY
+  ============================= -->
+  <section class="buy" id="buy">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">Available Across India</p>
+        <h2 class="section-title reveal reveal-delay-1">Find Us On</h2>
+        <p class="section-sub reveal reveal-delay-2">Shop Empress Farms coffee on your favourite platform. Delivered to your door, fresh from our roastery.</p>
+      </div>
+      <div class="buy-grid">
+        <a href="https://amazon.in/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=Empress+Farms" target="_blank" rel="noopener" class="buy-card reveal">
+          <div class="buy-logo-wrap"><span class="buy-logo amazon">amazon</span><span class="amazon-in">.in</span></div>
+          <p>Shop on Amazon</p>
+          <span class="buy-arrow">&#8594;</span>
+        </a>
+        <a href="https://dl.flipkart.com/dl/empress-farms-whole-roasted-coffee-beans-100-arabica-medium-dark-roast-premium-aaa-grade/p/itm276a73a30923c?pid=CFEHDZ3NB8275TUE&lid=LSTCFEHDZ3NB8275TUEB8UXQ2&marketplace=FLIPKART&q=arabica+coffee+beans&store=eat/dui&srno=s_1_8&otracker=AS_QueryStore_OrganicAutoSuggest_3_8_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_3_8_na_na_na&fm=search-autosuggest&iid=558b39c5-3749-435e-aaa3-bce94cf977e6.CFEHDZ3NB8275TUE.SEARCH&ppt=sp&ppn=sp&qH=de0ebaa72786e871&ov_redirect=true" target="_blank" rel="noopener" class="buy-card reveal reveal-delay-1">
+          <div class="buy-logo-wrap"><span class="buy-logo flipkart">Flipkart</span></div>
+          <p>Shop on Flipkart</p>
+          <span class="buy-arrow">&#8594;</span>
+        </a>
+        <a href="https://www.meesho.com/EMPRESSFARMS?ms=2" target="_blank" rel="noopener" class="buy-card reveal reveal-delay-2">
+          <div class="buy-logo-wrap"><span class="buy-logo meesho">meesho</span></div>
+          <p>Shop on Meesho</p>
+          <span class="buy-arrow">&#8594;</span>
+        </a>
+        <a href="https://www.jiomart.com/products?q=empress+farms" target="_blank" rel="noopener" class="buy-card reveal reveal-delay-3">
+          <div class="buy-logo-wrap"><span class="buy-logo jiomart">JioMart</span></div>
+          <p>Shop on JioMart</p>
+          <span class="buy-arrow">&#8594;</span>
+        </a>
+        <div class="buy-card buy-card--disabled reveal reveal-delay-4">
+          <div class="buy-logo-wrap"><span class="buy-logo bigbasket">bigbasket</span></div>
+          <p>Shop on BigBasket</p>
+          <span class="coming-soon-badge">Coming Soon</span>
+        </div>
+        <a href="https://wa.me/917900645036?text=Hi%2C%20I%20would%20like%20to%20order%20Empress%20Farms%20coffee." target="_blank" rel="noopener" class="buy-card buy-card--whatsapp reveal reveal-delay-4">
+          <div class="buy-logo-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span class="buy-logo whatsapp" style="color:#25D366">WhatsApp</span>
+          </div>
+          <p>Order via WhatsApp</p>
+          <span class="buy-arrow">&#8594;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+  ============================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">Empress Farms</p>
+          <p class="footer-tagline">Freshly Roasted. Royally Delicious.</p>
+          <p class="footer-since">Established 1991 &nbsp;·&nbsp; Uttarakhand, India</p>
+          <div class="footer-compliance">
+            <span>FSSAI: 22625071000608</span>
+            <span>GST: 05AALFE4527F1ZL</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#products" onclick="switchTab('arabica')">Arabica Coffee</a></li>
+              <li><a href="#products" onclick="switchTab('robusta')">Robusta Coffee</a></li>
+              <li><a href="#products" onclick="switchTab('green')">Green Coffee Beans</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#journey">Our Story</a></li>
+              <li><a href="#brew">Brew Guide</a></li>
+              <li><a href="#why">Why Us</a></li>
+              <li><a href="#buy">Where to Buy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Shop Now</h4>
+            <ul>
+              <li><a href="https://amazon.in/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=Empress+Farms" target="_blank" rel="noopener">Amazon.in</a></li>
+              <li><a href="https://dl.flipkart.com/dl/empress-farms-whole-roasted-coffee-beans-100-arabica-medium-dark-roast-premium-aaa-grade/p/itm276a73a30923c?pid=CFEHDZ3NB8275TUE&marketplace=FLIPKART" target="_blank" rel="noopener">Flipkart</a></li>
+              <li><a href="https://www.meesho.com/EMPRESSFARMS?ms=2" target="_blank" rel="noopener">Meesho</a></li>
+              <li><a href="https://www.jiomart.com/products?q=empress+farms" target="_blank" rel="noopener">JioMart</a></li>
+              <li><span class="footer-link-soon">BigBasket <em>(Coming Soon)</em></span></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul>
+              <li>
+                <a href="https://wa.me/917900645036?text=Hi%2C%20I%20would%20like%20to%20order%20Empress%20Farms%20coffee." target="_blank" rel="noopener" class="footer-whatsapp-link">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                  WhatsApp Us
+                </a>
+              </li>
+              <li><a href="tel:+917900645036" class="footer-phone">+91 79006 45036</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Empress Farms. All rights reserved.</p>
+        <p class="footer-bottom-right">Made with ♥ in Uttarakhand, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917900645036?text=Hi%2C%20I%20would%20like%20to%20order%20Empress%20Farms%20coffee." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float-label">Order Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
